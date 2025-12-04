@@ -1,5 +1,5 @@
 {
-  "name": "github-actions-mcp",
+  "name": "@iflow-mcp/github-actions-mcp-server",
   "version": "0.1.0",
   "description": "MCP server for using the GitHub Actions API",
   "license": "MIT",
